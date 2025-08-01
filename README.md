@@ -31,7 +31,7 @@ This project showcases both manual and automated testing on a sample buggy web a
 
 ## Files:
 - `test-cases/buggy_car_manual_testcases.xlsx` – Contains detailed test scenarios and outcomes
-- `bug-report-sample.pdf` – Summary of identified bugs with screenshots and severity
+- `TC001.png, TC003.mov, TC005.png` – Identified bugs with screenshots/screenrecords
 
 
 ##  Automated Testing
@@ -42,13 +42,10 @@ This project showcases both manual and automated testing on a sample buggy web a
 
 ## Files:
 - `selenium-scripts/login_test.py`
-- `selenium-scripts/rating_submission_test.py`
+- `selenium-scripts/get_all_clkbtn.py`
 
 
 ##  Sample Bugs Found
-
-- Overlapping rating button on small screen
-- Missing field validation messages
 - Broken "Popular Models" navigation link
 
 See `/screenshots/` for evidence.
